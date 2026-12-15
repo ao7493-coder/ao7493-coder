@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Ankit 👋
 
-<!--
-**ao7493-coder/ao7493-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE (AI & ML) student at SRMIST, looking for an AI/ML internship.
 
-Here are some ideas to get you started:
+## What I work with
+- Python, Django, Django REST Framework, Flask
+- Machine learning (scikit-learn), currently learning GenAI
+- DSA (C, now Python), SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- [Customer Churn Prediction](https://github.com/ao7493-coder/churn-prediction): ML model to predict customer churn
+- [LeetCode Solutions](https://github.com/ao7493-coder/Leetcode-): problems solved in Python
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/ankit-06992b3a4/
