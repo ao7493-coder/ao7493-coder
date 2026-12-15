@@ -1,15 +1,19 @@
 # Hi, I'm Ankit 👋
 
-CSE (AI & ML) student at SRMIST, looking for an AI/ML internship.
+Computer Science (AI & ML) student at SRMIST, open to internships and job opportunities.
 
-## What I work with
-- Python, Django, Django REST Framework, Flask
-- Machine learning (scikit-learn), currently learning GenAI
-- DSA (C, now Python), SQL
+## Skills
+- **Languages:** Python, C, Java, JavaScript, C++
+- **Backend:** Django, Django REST Framework, Flask
+- **Data and ML:** scikit-learn, Jupyter
+- **Core:** Data structures and algorithms, SQL, Git
 
-## Projects
-- [Customer Churn Prediction](https://github.com/ao7493-coder/churn-prediction): ML model to predict customer churn
+## Project
+- [Customer Churn Prediction](https://github.com/ao7493-coder/churn-prediction): machine learning model to predict customer churn, built for an internship assignment
+
+## DSA practice
 - [LeetCode Solutions](https://github.com/ao7493-coder/Leetcode-): problems solved in Python
 
-## Connect
+## Contact
 - LinkedIn: https://www.linkedin.com/in/ankit-06992b3a4/
+- Email: fpankit108@gmail.com
